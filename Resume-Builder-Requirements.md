@@ -1,9 +1,9 @@
-## USER REQUIREMENTS:
+## USER AND FUNCTIONAL REQUIREMENTS:
 *    Creating a resume.
-*    Deleting the resume.
-*    Displaying the resume.
-*    Updating the resume.
-*    Downloading the resune in PDF fromat.
+*    Deleting the resume using id number.
+*    Displaying the resume using id number.
+*    Updating the resume using id number.
+*    Downloading the resume in PDF fromat.
 
 ## DEVELOPER REQUIREMENTS:
 *    Personal details of the user.
