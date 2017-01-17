@@ -3,7 +3,7 @@
 * Students who actively participated in various competitions 
 * Students who have more leadership qualities 
 
-## DEVELOPER OPTIONS : 
+## DEVELOPER REQUIREMENTS : 
 * Getting correct details of the students from the management
 * Showing proper information to companies
 * Front-end page should be attractive
